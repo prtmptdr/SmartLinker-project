@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" th:replace="~{base::parent(~{::#content},~{::title},~{::script})}">
+<head>
+  <!-- The title for this specific page -->
+  <title>About - SmartLinker</title>
+  
+  <!-- Page-specific CSS can go here, but base.html loads the main files -->
+  <link rel="stylesheet" data-th-href="@{'/css/output.css'}"/>
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- 
+    This is the main content block.
+    Thymeleaf will grab this entire div and inject it into your base.html template.
+  -->
+  <div id="content" class="text-gray-800 dark:text-white">
+    
+    <!-- 
+      Using pt-24 here to push the content down.
+      This is a common practice if you have a fixed navbar at the top.
+    -->
+    <div class="container mx-auto px-4 py-16 pt-24">
+
+      <!-- Page Header -->
+      <h1 class="text-4xl lg:text-5xl font-bold text-center mb-4">
+        About SmartLinker
+      </h1>
+      <p class="text-xl text-center text-gray-600 dark:text-gray-300 mb-12">
+        Your contacts, organized and secure, wherever you are.
+      </p>
+
+      
+
+      <!-- Our Mission Section -->
+      <div class="max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl font-semibold mb-4 text-center">Our Mission</h2>
+        <p class="text-lg text-center text-gray-700 dark:text-gray-200">
+          Our mission is to provide a simple, intuitive, and highly secure platform 
+          for managing all your personal and professional contacts. We believe that 
+          your data should be accessible, organized, and, above all, private. 
+          Say goodbye to scattered spreadsheets and lost phone numbers.
+        </p>
+      </div>
+
+      <!-- Key Features Section -->
+      <div class="mb-16">
+        <h2 class="text-3xl font-semibold text-center mb-10">Features at a Glance</h2>
+        
+        <!-- Feature Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <!-- Feature Card 1: Secure Auth -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+            <div class="flex items-center mb-4">
+              <!-- Font Awesome icon (loaded from your base.html) -->
+              <i class="fas fa-lock text-3xl text-blue-500 mr-4"></i>
+              <h3 class="text-2xl font-semibold">Secure Authentication</h3>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">
+              Robust user login and registration system ensures that only you can 
+              access your private contact list.
+            </p>
+          </div>
+
+          <!-- Feature Card 2: CRUD -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+            <div class="flex items-center mb-4">
+              <i class="fas fa-address-book text-3xl text-green-500 mr-4"></i>
+              <h3 class="text-2xl font-semibold">Full Contact Management</h3>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">
+              Easily Add, View, Edit, and Delete your contacts with a clean and 
+              user-friendly interface.
+            </p>
+          </div>
+
+          <!-- Feature Card 3: Cloud -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+            <div class="flex items-center mb-4">
+              <i class="fas fa-cloud text-3xl text-purple-500 mr-4"></i>
+              <h3 class="text-2xl font-semibold">Cloud-Based Access</h3>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">
+              Your contacts are stored securely in the cloud, accessible from any 
+              device, anywhere in the world.
+            </p>
+          </div>
+
+          <!-- Feature Card 4: Search -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+            <div class="flex items-center mb-4">
+              <i class="fas fa-search text-3xl text-yellow-500 mr-4"></i>
+              <h3 class="text-2xl font-semibold">Dynamic Search</h3>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">
+              Instantly find the contact you're looking for with our powerful 
+              and fast search functionality.
+            </p>
+          </div>
+
+          <!-- Feature Card 5: Profile -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+            <div class="flex items-center mb-4">
+              <i class="fas fa-user-circle text-3xl text-red-500 mr-4"></i>
+              <h3 class="text-2xl font-semibold">User Profile Management</h3>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">
+              Manage your own account details, update your password, and personalize 
+              your experience.
+            </p>
+          </div>
+
+          <!-- Feature Card 6: Dashboard -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+            <div class="flex items-center mb-4">
+              <i class="fas fa-tachometer-alt text-3xl text-indigo-500 mr-4"></i>
+              <h3 class="text-2xl font-semibold">Personal Dashboard</h3>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">
+              A central hub to see an overview of your contacts and quickly 
+              navigate to key actions.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- "Who is this for?" Section (Applications) -->
+      <div class="max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl font-semibold text-center mb-4">Who Is This For?</h2>
+        <p class="text-lg text-center text-gray-700 dark:text-gray-200 mb-6">
+          This application is perfect for:
+        </p>
+        <ul class="list-disc list-inside text-lg text-gray-700 dark:text-gray-200 space-y-2 max-w-md mx-auto">
+          <li>
+            <strong>Individuals</strong> wanting to separate and secure their personal network.
+          </li>
+          <li>
+            <strong>Freelancers</strong> who need to manage their client list and project contacts.
+          </li>
+          <li>
+            <strong>Small Business Owners</strong> looking for a free, simple CRM solution.
+          </li>
+          <li>
+            <strong>Anyone</strong> tired of losing contacts when they switch phones!
+          </li>
+        </ul>
+      </div>
+
+      <!-- Call to Action (CTA) -->
+      <div class="text-center">
+        <h2 class="text-3xl font-semibold mb-4">Ready to Get Organized?</h2>
+        <p class="text-xl text-gray-600 dark:text-gray-300 mb-8">
+          Create your free account today and start managing your contacts smarter.
+        </D>
+        <a
+          th:href="@{/register}"
+          class="text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-lg px-8 py-3 transition-colors duration-300 dark:bg-blue-500 dark:hover:bg-blue-600"
+        >
+          Get Started for Free
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 
+    This is the script fragment. 
+    It MUST be present to match the th:replace selector in the <html> tag.
+    We can leave it empty, or add page-specific JS here.
+  -->
+  <script>
+    console.log("About page loaded");
+  </script>
+
+</body>
+</html>

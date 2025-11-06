@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  th:replace="~{base :: parent(~{::#content},~{::title},~{::script})}"
+>
+  <head>
+    <!-- The title for this specific page -->
+    <title>Contact Us - Smart Contact Manager</title>
+
+    <!-- Page-specific CSS can go here, but base.html loads the main files -->
+    <link rel="stylesheet" data-th-href="@{'/css/output.css'}"/>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- 
+      This is the main content block.
+      Thymeleaf will grab this entire div and inject it into your base.html template.
+    -->
+    <div id="content" class="text-gray-800 dark:text-white">
+      
+      <!-- Using pt-24 to push content below the fixed navbar -->
+      <div class="container mx-auto px-4 py-16 pt-24">
+
+        <!-- Page Header -->
+        <h1 class="text-4xl lg:text-5xl font-bold text-center mb-4">
+          Get in Touch
+        </h1>
+        <p class="text-xl text-center text-gray-600 dark:text-gray-300 mb-16 max-w-2xl mx-auto">
+          Have a question, feedback, or need support? We'd love to hear from you. 
+          Fill out the form below or reach out to us directly.
+        </p>
+
+        <!-- Main Content Grid: Form on the left, Info on the right -->
+        <div class="grid md:grid-cols-2 gap-16 items-start">
+
+          <!-- Column 1: Contact Form -->
+          <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-lg border border-gray-200 dark:border-gray-700">
+            <h2 class="text-2xl font-semibold mb-6">Send Us a Message</h2>
+            
+            <!-- 
+              NOTE: You'll need to add a 'th:action' and 'method' to this form 
+              to make it submit to your Spring Boot backend.
+            -->
+            <form action="#" method="POST">
+              <!-- Name Field -->
+              <div class="mb-5">
+                <label for="name" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your Name</label>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name"
+                  class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white" 
+                  placeholder="John Doe" 
+                  required 
+                />
+              </div>
+              
+              <!-- Email Field -->
+              <div class="mb-5">
+                <label for="email" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your Email</label>
+                <input 
+                  type="email" 
+                  id="email" 
+                  name="email"
+                  class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white" 
+                  placeholder="name@example.com" 
+                  required 
+                />
+              </div>
+
+              <!-- Message Field -->
+              <div class="mb-5">
+                <label for="message" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Your Message</label>
+                <textarea 
+                  id="message" 
+                  name="message"
+                  rows="6" 
+                  class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white" 
+                  placeholder="Leave a comment..."
+                ></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button 
+                type="submit" 
+                class="text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-8 py-3 text-center dark:bg-blue-500 dark:hover:bg-blue-600 dark:focus:ring-blue-800 transition-colors duration-300"
+              >
+                Submit Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Column 2: Contact Information -->
+          <div class="space-y-8">
+            <!--  -->
+            <!-- Contact Info Block 1: Address -->
+            <div class="flex items-start p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
+              <i class="fas fa-map-marker-alt text-3xl text-blue-500 mr-6 mt-1"></i>
+              <div>
+                <h3 class="text-2xl font-semibold mb-2">Our Office</h3>
+                <p class="text-gray-600 dark:text-gray-300 text-lg">
+                  SP, narayan nagar<br>
+                  Bhopal, MP
+                </p>
+              </div>
+            </div>
+
+            <!-- Contact Info Block 2: Email -->
+            <div class="flex items-start p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
+              <i class="fas fa-envelope text-3xl text-green-500 mr-6 mt-1"></i>
+              <div>
+                <h3 class="text-2xl font-semibold mb-2">Email Us</h3>
+                <p class="text-gray-600 dark:text-gray-300 text-lg">
+                  Support: <a href="mailto:patidarpritam600@gmail.com" class="text-blue-500 hover:underline">patidarpritam600@gmail.com</a><br>
+                  Sales: <a href="mailto:patidarpritam600@gmail.com" class="text-blue-500 hover:underline">patidarpritam600@gmail.com</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Contact Info Block 3: Phone -->
+            <div class="flex items-start p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
+              <i class="fas fa-phone-alt text-3xl text-yellow-500 mr-6 mt-1"></i>
+              <div>
+                <h3 class="text-2xl font-semibold mb-2">Call Us</h3>
+                <p class="text-gray-600 dark:text-gray-300 text-lg">
+                  +91-9329873969<br>
+                  Mon - Fri, 9am - 5pm 
+                </p>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 
+      This is the script fragment. 
+      It MUST be present to match the th:replace selector in the <html> tag.
+    -->
+    <script>
+      console.log("Contact page loaded");
+    </script>
+  </body>
+</html>
